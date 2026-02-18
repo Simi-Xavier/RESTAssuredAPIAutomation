@@ -1,0 +1,7 @@
+/Users/dennisfernandez/Simi/eclipseWorkSpace/APIRestAssured/src/main/java/base/Base.java
+/Users/dennisfernandez/Simi/eclipseWorkSpace/APIRestAssured/src/main/java/util/Common.java
+/Users/dennisfernandez/Simi/eclipseWorkSpace/APIRestAssured/src/main/java/util/ConfigReader.java
+/Users/dennisfernandez/Simi/eclipseWorkSpace/APIRestAssured/src/main/java/util/Endpoints.java
+/Users/dennisfernandez/Simi/eclipseWorkSpace/APIRestAssured/src/main/java/util/GenericHeaders.java
+/Users/dennisfernandez/Simi/eclipseWorkSpace/APIRestAssured/src/main/java/util/JsonConversionToString.java
+/Users/dennisfernandez/Simi/eclipseWorkSpace/APIRestAssured/src/main/java/util/payloadStrings/AddBook.java
