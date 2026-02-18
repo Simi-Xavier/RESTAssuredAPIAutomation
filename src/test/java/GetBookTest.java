@@ -51,7 +51,8 @@ public class GetBookTest extends Base{
 				response.then()
 						.spec(responseSpec);
 				
-				Assert.assertEquals(response.jsonPath().getString("book_name[0]"), "Testing Profession");			 
+				Assert.assertEquals(response.jsonPath().getString("book_name[0]"), "Testing Profession");		
+				Assert.assertEquals(response.jsonPath().getString("isbn[0]"), "jdk");
 				
 	}
 	
